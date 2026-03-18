@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saravanan D — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">SD</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+      <p class="preloader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SD<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="photo-ring-outer">
+          <div class="photo-ring-inner">
+            <img src="images/profile.png" alt="Saravanan D" class="hero-photo" />
+          </div>
+        </div>
+        <div class="photo-badge">
+          <i class="fas fa-circle pulse-dot"></i>
+          <span>Open to Work</span>
+        </div>
+      </div>
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          Computer Science Engineer
+        </div>
+        <h1 class="hero-name">
+          <span class="name-line">Saravanan</span>
+          <span class="name-line name-accent">D</span>
+        </h1>
+        <div class="hero-roles">
+          <span class="role-text" id="roleText"></span><span class="role-cursor">|</span>
+        </div>
+        <p class="hero-tagline">
+          Passionate about building <span class="highlight-text">intelligent software systems</span>
+          and real-world technology solutions that make a difference.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i>
+            View Projects
+            <span class="btn-glow"></span>
+          </a>
+          <a href="resume.pdf" download class="btn btn-outline">
+            <i class="fas fa-download"></i>
+            Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="#" class="social-icon" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:saravana200421@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+    <div class="floating-icons">
+      <div class="float-icon" style="--delay:0s;--x:8%;--y:22%"><i class="fab fa-java"></i></div>
+      <div class="float-icon" style="--delay:0.8s;--x:88%;--y:18%"><i class="fab fa-python"></i></div>
+      <div class="float-icon" style="--delay:1.6s;--x:92%;--y:68%"><i class="fab fa-aws"></i></div>
+      <div class="float-icon" style="--delay:2.4s;--x:4%;--y:72%"><i class="fab fa-git-alt"></i></div>
+      <div class="float-icon" style="--delay:3.2s;--x:50%;--y:6%"><i class="fas fa-microchip"></i></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// about_me.js</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo-col" data-aos="fade-right">
+          <div class="about-photo-frame">
+            <img src="images/profile.png" alt="Saravanan D" />
+            <div class="frame-corner tl"></div>
+            <div class="frame-corner tr"></div>
+            <div class="frame-corner bl"></div>
+            <div class="frame-corner br"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="5">0</span><span class="stat-unit">+</span>
+              <span class="stat-label">Months Interning</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span><span class="stat-unit">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="4">0</span><span class="stat-unit">+</span>
+              <span class="stat-label">Languages Known</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col" data-aos="fade-left">
+          <div class="about-card glass-card">
+            <p class="about-para">
+              I am a <strong>Computer Science Engineering student</strong> passionate about software development and building impactful technology solutions. I have hands-on experience in <span class="text-accent">Java, Python, C++</span>, and cloud technologies.
+            </p>
+            <p class="about-para">
+              My interests include <span class="text-accent">IoT systems</span>, image processing, and modern web development. I enjoy solving real-world problems through clean and efficient code.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Virudhunagar, Tamil Nadu, India</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>B.E. Computer Science — PSR Engineering College</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-envelope"></i>
+                <span>saravana200421@gmail.com</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 7868998445</span>
+              </div>
+            </div>
+            <div class="about-cta">
+              <a href="resume.pdf" download class="btn btn-primary btn-sm">
+                <i class="fas fa-file-pdf"></i> View Resume
+              </a>
+              <a href="#contact" class="btn btn-outline btn-sm">
+                <i class="fas fa-paper-plane"></i> Hire Me
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// skills.json</span>
+        <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="skills-progress-row" data-aos="fade-up">
+        <div class="progress-item">
+          <div class="progress-header"><span>Java</span><span class="progress-pct">85%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header"><span>Python</span><span class="progress-pct">80%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header"><span>C / C++</span><span class="progress-pct">78%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="78"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header"><span>IoT &amp; OpenCV</span><span class="progress-pct">75%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header"><span>AWS &amp; Cloud</span><span class="progress-pct">70%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap"><i class="fas fa-code"></i></div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-blue">Java</span>
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-blue">C</span>
+            <span class="tag tag-blue">C++</span>
+          </div>
+        </div>
+        <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap icon-red"><i class="fas fa-microchip"></i></div>
+            <h3>Technologies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-red">IoT</span>
+            <span class="tag tag-red">OpenCV</span>
+            <span class="tag tag-red">Image Processing</span>
+          </div>
+        </div>
+        <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap icon-green"><i class="fas fa-tools"></i></div>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-green">AWS</span>
+            <span class="tag tag-green">Postman</span>
+            <span class="tag tag-green">Git</span>
+            <span class="tag tag-green">GitHub</span>
+          </div>
+        </div>
+        <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap icon-purple"><i class="fas fa-users"></i></div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-purple">Problem Solving</span>
+            <span class="tag tag-purple">Team Collaboration</span>
+            <span class="tag tag-purple">Communication</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// projects.py</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-image">
+            <div class="project-img-placeholder">
+              <div class="placeholder-icon"><i class="fas fa-ambulance"></i></div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="project-number">01</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Ambulance Detection &amp; Alerting System</h3>
+            <p class="project-desc">AI-based system using OpenCV and image processing to automatically detect ambulances and trigger emergency response alerts for smarter traffic management.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Image Processing</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-btn"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-btn project-btn-alt"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image">
+            <div class="project-img-placeholder placeholder-2">
+              <div class="placeholder-icon"><i class="fas fa-cloud-sun-rain"></i></div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="project-number">02</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Real-Time Weather Monitoring System</h3>
+            <p class="project-desc">IoT-based system collecting environmental sensor data and streaming it to the cloud for real-time meteorological analysis and decision support.</p>
+            <div class="project-tech">
+              <span class="tech-tag">IoT Sensors</span>
+              <span class="tech-tag">Cloud Services</span>
+              <span class="tech-tag">AWS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-btn"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-btn project-btn-alt"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// experience.json</span>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Development Intern</h3>
+                <h4 class="timeline-company"><i class="fas fa-building"></i> Lambda Technology, Virudhunagar</h4>
+              </div>
+              <div class="timeline-period"><i class="fas fa-calendar-alt"></i><span>Jun 2024 – Sep 2024</span></div>
+            </div>
+            <ul class="timeline-points">
+              <li><i class="fas fa-chevron-right"></i> Developed applications using C, C++, and Java with hands-on debugging</li>
+              <li><i class="fas fa-chevron-right"></i> Contributed to multiple SDLC stages including testing and code review</li>
+              <li><i class="fas fa-chevron-right"></i> Worked collaboratively on team-based programming projects</li>
+            </ul>
+            <div class="timeline-cert"><i class="fas fa-certificate"></i><span>Certification: Advanced Diploma in Java Programming</span></div>
+            <div class="timeline-tags">
+              <span class="t-tag">C</span><span class="t-tag">C++</span><span class="t-tag">Java</span><span class="t-tag">SDLC</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-item-right" data-aos="fade-left">
+          <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Web Development Intern</h3>
+                <h4 class="timeline-company"><i class="fas fa-building"></i> VelTech Technologies, Chennai</h4>
+              </div>
+              <div class="timeline-period"><i class="fas fa-calendar-alt"></i><span>Jun 2023</span></div>
+            </div>
+            <ul class="timeline-points">
+              <li><i class="fas fa-chevron-right"></i> Worked on interactive and responsive website components</li>
+              <li><i class="fas fa-chevron-right"></i> Improved understanding of front-end development and client-server architecture</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="t-tag">HTML</span><span class="t-tag">CSS</span><span class="t-tag">JavaScript</span><span class="t-tag">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="education section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// education.md</span>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card glass-card edu-main" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <div class="edu-badge">Currently Pursuing</div>
+            <h3>B.E. Computer Science &amp; Engineering</h3>
+            <h4><i class="fas fa-university"></i> PSR Engineering College, Sivakasi</h4>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> Expected May 2026</span>
+              <span class="cgpa-badge">CGPA: <strong>7.6</strong> / 10</span>
+            </div>
+          </div>
+          <div class="edu-deco"></div>
+        </div>
+        <div class="edu-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="edu-icon-wrap edu-icon-sm"><i class="fas fa-school"></i></div>
+          <div class="edu-body">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <h4><i class="fas fa-map-marker-alt"></i> Noble Matriculation Hr. Sec. School, Virudhunagar</h4>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> 2020 – 2022</span>
+              <span class="cgpa-badge cgpa-alt">Score: <strong>76%</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="edu-icon-wrap edu-icon-sm"><i class="fas fa-book-open"></i></div>
+          <div class="edu-body">
+            <h3>Secondary School Leaving Certificate (SSLC)</h3>
+            <h4><i class="fas fa-map-marker-alt"></i> Noble Matriculation Hr. Sec. School, Virudhunagar</h4>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> 2020</span>
+              <span class="cgpa-badge cgpa-alt">Score: <strong>72%</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// contact.sh</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="title-line"></div>
+        <p class="section-sub">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card glass-card">
+            <h3>Let's Connect</h3>
+            <p>Open to internships, full-time roles, and exciting projects. Let's build something amazing together.</p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:saravana200421@gmail.com">saravana200421@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon-wrap"><i class="fas fa-phone"></i></div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+917868998445">+91 7868998445</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Virudhunagar, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+              <a href="mailto:saravana200421@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <div class="contact-form-card glass-card">
+            <h3>Send a Message</h3>
+            <form id="contactForm" onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your Name" required />
+                  <span class="form-focus-line"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                  <span class="form-focus-line"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+                <span class="form-focus-line"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                <span class="form-focus-line"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fas fa-paper-plane"></i> Send Message
+                <span class="btn-glow"></span>
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+              <h4>Message Sent!</h4>
+              <p>Thanks for reaching out. I'll get back to you soon!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>SD<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Designed &amp; Built by <span class="accent">Saravanan D</span> · 2024</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
